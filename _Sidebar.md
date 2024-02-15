@@ -1,6 +1,6 @@
 # Colleges
 
-- [Week 1 - Kilian Valkhof]()
+- [Week 1 - Kilian Valkhof](https://github.com/lainecedes/weekly-nerd/wiki/week%E2%80%901)
 - [Week 2 - Fenna de Wilde]()
 
 # Posts
