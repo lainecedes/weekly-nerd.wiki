@@ -4,4 +4,4 @@
 - [Week 2 - Fenna de Wilde](https://github.com/lainecedes/weekly-nerd/wiki/week%E2%80%902)
 
 # Posts
-- [Post - 16 februari]()
+- [Post - 16 februari](https://github.com/lainecedes/weekly-nerd/wiki/first%E2%80%90post)
