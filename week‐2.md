@@ -1,6 +1,6 @@
 # Fenna de Wilde
 
-Fenna de Wilde is een creative Creative (front end) developer die werkt bij de Noorse design studio Bakken en Baeck. Ze is een oud student die de minor Web Design and Development heeft gevolgd bij het Hogeschool van Amsterdam
+Fenna de Wilde is een creative (front end) developer die werkt bij de Noorse design studio Bakken en Baeck. Ze is een oud student die de minor Web Design and Development heeft gevolgd bij het Hogeschool van Amsterdam
 
 Ze heeft een paar mooie websites ontworpen, zoals de websites van de bedrijven Moooi, een luxe interieurswinkel, en Phantom, een crypto wallet. Ze maakt vooral websites die playful en vriendelijk oogt, met veel animaties en interactieve elementen.  
 
