@@ -1,74 +1,57 @@
 # Kilian Valkhof
 
-Kilian Valkhof is een web developer die deel uitmaakt van Elektron en is ook de founder van Polypane, een web browser voor developers om hun websites te bouwen en te verbeteren. Hij heeft al meer dan 20 websites gebouwd and counting
+Kilian Valkhof is a web developer who is part of Elektron and is also the founder of Polypane, a web browser for developers to build and improve their websites. He has already built more than 20 websites and counting.
 
-## "Stop using Javascript"
+## Stop using Javascript!
 
-"The rule of least power: choose the least powerful language suitable for a given purpose."
+Out of all the 3 languages, JS is the most breakable, then CSS and HTML. This makes a lot of sense if you work a lot with progressive enhancement. If you're developing, it's very easy to use too much data with Javascript. But, browser makers are listening and are implementing the stuff we built by hand. There's a saying for this: Once you learn something, you don't learn it again. That means that everything we build in a browsers, just keeps working. The functionality keeps working, but that doesn't mean there are better ways to achieve it. S
 
-Van alle 3 talen is JS het meest breekbare, dan CSS en HTML. Dit is wel logisch als je veel met progressive enhancement bezig bent.
-Met Javascript is het namelijk heel makkelijk om te veel gegevens te gebruiken
-Browser makers are listening and are implementing the stuff we built by hand
-Once you learn something, you don’t learn it again: Alles wat je bouwt in browser, blijft werken. De functionaliteiten blijven werken maar dat wil niet zeggen dat er betere manieren zijn om dat te bereiken.
-
-Dus als er iets is gebouwd, kan je in de komende jaren in je carriere proberen betere manieren te vinden om dat toe te passen. Hier zijn een paar manieren of methodes die je kan toepassen in plaats van Javascript:
+So if something is built, you can try to find better ways to apply that in the coming years of your career. Here are a few ways or methods you can apply instead of Javascript:
 
 ### Custom toggles
-Op web heb je een checkbox die je kan gebruiken zodat gebruikers iets kunnen selecteren met hun muis, en op touchscreens heb je switches en toggles.
+On the web, you have checkboxes that you can use so users can select something with their mouse. and on touchscreens, you have switches and toggles. But, you're much better off using checkboxes and preferring to style that as a toggle with CSS. This helps with browser functionality and accessibility while still being usable on your phone. It's much better than looking for an easy fix on the internet that uses unnecessary JS, for example.
 
-Maar, je kan veel beter checkboxes gebruiken en dat liever stylen als een toggle met CSS. Dit helpt met de functionaliteit en toegankelijkheid van de browser terwijl het toch bruikbaar is voor je telefoon. Het is veel beter dan dat je een makkelijke fix zoekt op internet waarbij er onnodig JS wordt gebruikt, for example.
-
-Appearance: none
-Vorm elementen en afbeeldingen zijn “replaced content”
-Houdt in dar je browser je html rendeert en de ruimte vrijhoudt voor dit, en dit vervangt met een input element ( afbeelding los gedownwload en de rest via OS gerenderd)
-Betekent dat je input elementen minder stijlbaar zijn.
-
-Dit zorgt er voor dat het werkt zoals het hoort.
-:checked
-:checked::before
-
-Voor devices met geen muis
-Vroeger deden ze outline: none
-
-Nu doen ze focus-visible gebruiken. Dit geldt enkel als je geen muis hebt om het te togen
-En dan kan je een outline gebruiken dat dit omlijnd en laat zien dat je het hebt geselecteerd.
-
-Dit kan in Safari, handig voor developers, verschillende toggles maar is geen officiele standaard
-
-### Datalist
-Datalists zijn elementen ingebouwd in HTML en een manier om suggesties te geven in de browser voor input.
-Als je typt, krijg je automatisch suggesties om in te voeren en je kan nog steeds andere dingen invoeren als het kan
-En als je het niet weet kan je een dropdown toevoegen met alle opties waar je uit kan kiezen.
-
-**Color picker**
-Input type = color
-Als je erop klikt krijg je een kleurenpalet met opties
-Browser kan je hele scherm af om kleuren te selecteren en kan niet met Javascript omdat dit niet mag (why?).
+These checkboxes are also known as "replaced content", and this refers to elements such as images or input fields, where the browser renders them with their own space allocation rather than being styled directly through CSS. This means that while the browser knows where to place them, it doesn't allow as much styling flexibility compared to other elements. The CSS ```appearance:none``` ensures that these elements function properly and maintain their intended appearance across different browsers and devices, and you can ass the pseudoelements ::before and ::after to make your own custom appearances for your toggle button.
 
 
-`input { color-scheme: dark; }`
-Dit geeft de browser een dark mode thema, volgens de selectie van je OS
+In the past, when developers needed to toggle a button on non-mouse devices, they often used outline:none to remove the focus outline. However, for better accessibility, it's now recommended to use focus-visible instead. This ensures that users navigating with keyboards or other non-mouse input methods can still easily identify which element has focus, improving the overall usability and inclusivity of the interface.
+
+### Datalists
+Datalists, built into HTML, offer suggestions in web browser input fields. When users type, they receive automatic suggestions and can continue typing or select from options in a dropdown menu. This simplifies data input, making it more efficient and convenient.
+
+```
+<datalist id="browsers">
+  <option value="Edge">
+  <option value="Firefox">
+  <option value="Chrome">
+  <option value="Opera">
+  <option value="Safari">
+</datalist>
+```
+### Color picker
+The ```input type=color``` feature in HTML triggers a color picker when clicked, providing users with a palette of color options. However, the browser controls the entire screen for selecting colors, and JavaScript is restricted from interacting with this process due to security concerns.
+
+```  
+<label for="favorite-color">Select a color:</label>
+<input type="color" id="favorite-color" name="favorite-color" value="#ff0000"> 
+```
+
+### Color schemes
+
+There are light, dark and custom schemes you can implement on your website or app. For example, by using ```color-scheme: dark``` in CSS, you're telling the browser to switch to a dark mode theme, matching your operating system's choice. This keeps input elements in line with the overall look of your system, making everything more consistent and easy on the eyes.
+
+``` 
+input { 
+    color-scheme: dark; 
+}
+```
 
 
-### In page transitions
+### Smooth in page transitions
+When you click on a link to navigate to another page on a website, it happens instantly, which can be annoying. In the past, developers used jQuery to create smooth transitions for this, but it required hundreds of lines of JavaScript code. Now, you can achieve the same effect with just one line of CSS: ```scroll-behavior: smooth```. This adds a smooth transition. For people sensitive to motion, such as those with motion sickness or balance issues, you can use a media query, like ```prefers-reduced-motion: no-preference```, to maintain smooth navigation.
 
-Als je op een webpagina zit en met een linkje naar een ander pagina gaat, dat doet ie dan instant en dat kan vervelend zijn.
-Dan had je een mooie transitie daarvoor en vroeger deden ze dit met de framework jQuery waar je elementen kon vinden
-Maar voor dit moet je ook honderden JS regels gebruiken .. maar kan je vervangen met 1 regel CSS:
-`scroll-behaviour: smooth;`
-Dit is ook beschikbaar in JS
-
-Springen is vervelend voor veel mensen met bijv evenwichtsproblemen (motion sickness) dus daarvoor kan je een media querie maken
-Prefers-reduced-motion: no-preference
-
-### Smooth
-Stel als je een fixed header hebt 
-Scroll-margin
-Dit werkt alleen als er gescrolled word
-
-:Target pseudo class
-Fixed kan je niet stijlen en je hebt afhankelijk van de viewport
-Dus je kan sticky gebruiken dat je wil blijven tonen terwijl de gebruiker door je pagina scroll
+### Navigation and header layouts
+If you have a header that stays put as you scroll, the ```scroll-margin``` only affects scrolling actions. You can't style fixed elements based on what part of the page is targeted, and it changes depending on the screen size. So instead, you can use ```position: sticky``` to keep elements in view while scrolling.
 
 ### Carousels en sliders
 Scroll-snap api’s in CSS
@@ -79,16 +62,7 @@ Scroll snap align op child
 Oh snap video van Adam argyle
 
 ### Accordions and modals
-Accordion, gebruik je vaak om je pagina te organiseren
-Hiervoor heb je details and summary in HTML
-Hiermee kan je content opsplitsen en dit overzichtelijker maken
-Details bij open zetten om de content alvast open te zetten
-Open attribute is live, hij update automatisch de state
-
-Het driehoekje kan je met marker pseudo element personaliseren (misschien iets voor je portfolio!!!!)
-En dan met [open] marker kan je de open icon ook toepassen
-
-Je hebt ook een summary:hover voor een hover state en ook om te laten weten dat het een interactief element is .
+Accordions are a helpful way to organize your webpage. You can use ```details``` and ```summary``` elements for this. They let you split up content and make it easier to understand. If you want some content to be visible right away, you can set it to open with the details tag. The open feature automatically updates to show what's open. You can also personalize the little triangle indicator using the ```::marker``` pseudo-element. Plus, you can use ```[open]``` to apply styles specifically when something is open. For a hover effect and to show it's interactive, you can use ```summary:hover```.
 
 ### <dialog>
 (Heeft wel een beetje JS nodig om te te tonen)
